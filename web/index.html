@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>盯珍 · 投研工作台</title><link rel="stylesheet" href="/desk.css"><script src="/desk.js" defer></script></head>
+<body><aside><header><span class="mark" aria-hidden="true">盯</span><div><b>盯珍</b><small>可信投研工作台</small></div></header>
+<nav aria-label="研究档案"><h2>研究档案</h2><button class="stock" data-code="301308">江波龙 <small>301308.SZ</small></button><button class="stock" data-code="600519">贵州茅台 <small>600519.SH</small></button></nav></aside>
+<main><div class="breadcrumb">研究工作台　/　财报档案</div><div class="headline"><div><h1 id="name"></h1><p id="subtitle"></p></div><label class="history">历史版本<select id="versions" aria-label="历史版本"></select></label></div>
+<div class="layout"><div class="report"><section class="summary"><div class="sectionhead"><h2>研究结论</h2><span id="stamp"></span></div><p id="metric"></p><div id="value"></div><div id="changes"></div><div id="comparison" hidden></div><div id="answer" aria-live="polite"></div></section>
+<section><div class="sectionhead"><h2>公告证据</h2><span id="count"></span></div><div id="cards"></div></section>
+<details id="audit" hidden><summary>工具调用记录</summary><pre id="trace"></pre></details></div>
+<form id="query"><div class="sectionhead"><h2>发起查证</h2></div><label for="company">公司与报告期</label><select id="company"><option value="301308">江波龙 · 2024 年报</option><option value="600519">贵州茅台 · 2023 年报</option></select>
+<label for="cutoff">研究截止日</label><input id="cutoff" type="date" required><label for="question">研究问题</label><textarea id="question" required maxlength="500"></textarea><button id="submit">在线查证 <span>↗</span></button><p id="status" role="status"></p></form>
+</div></main></body></html>

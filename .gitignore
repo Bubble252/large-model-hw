@@ -1,0 +1,33 @@
+# local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# app build and local state
+app/web/node_modules/
+app/web/dist/
+app/web/*.tsbuildinfo
+app/reports/*
+!app/reports/.gitkeep
+app/data/
+app/.pytest_cache/
+app/.venv/
+
+# experiment outputs and credentials
+reports/
+runs/
+datasets/
+models/
+checkpoints/
+outputs/
+cache/
+dist/
+tools/
+*.log
+.~*.pptx
